@@ -31,7 +31,7 @@ function App() {
       <Nome texto = "renan" dia = "terça" />
       <Nome texto = "pedro" dia = "05/05/2026"/>
 
-      <Bunner site = "hello"/>
+      <Bunner site = "hello" texto="cachorro adestrado"/>
 
     </>
   )
